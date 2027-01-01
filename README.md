@@ -1,5 +1,7 @@
 # secure-file-upload
 
+[![CI](https://github.com/mueezahmed455/secure-file-upload/actions/workflows/ci.yml/badge.svg)](https://github.com/mueezahmed455/secure-file-upload/actions/workflows/ci.yml)
+
 Zero-dependency TypeScript pipeline for validating, quarantining, scanning, and signing file uploads using Node.js v24 native TypeScript and built-in `node:crypto`.
 
 ## Scope
